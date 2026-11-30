@@ -1,0 +1,18 @@
+addr = "localhost:5000"
+extaddr = "http://localhost:5000"
+name = "mediathek:almaproxy:01"
+wsbroker = "https://localhost:8765"
+channels = ["mediathek01"]
+default_reader = "rfid-reader-station-01"
+default_isil = "CH-001596-0"
+default_afi = "07"
+max_tags = 100
+
+[clienttls.vault]
+addr = "https://localhost:8200"
+tokentype = "file"
+token = "certs/token.txt"
+capath = "certs/minivault.ca.pem"
+certtype = "pair"
+cert = "certs/slsp/almaproxy.cert.pem"
+key = "certs/slsp/almaproxy.key.pem"
